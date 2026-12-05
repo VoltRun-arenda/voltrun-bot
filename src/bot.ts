@@ -30,7 +30,7 @@ http.createServer((req, res) => {
 const ADMIN_SECRET = 'VoltRun';
 
 // Хранилище сессий регистрации
-const registrationSessions: Record<number, { step: string;  any }> = {};
+const registrationSessions: Record<number, { step: string; data: any }> = {};
 
 // ============================================
 // ФУНКЦИЯ ПРОВЕРКИ РЕГИСТРАЦИИ
